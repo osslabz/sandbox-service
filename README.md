@@ -2,10 +2,10 @@
 
 [![License](https://img.shields.io/github/license/osslabz/sandbox-service)](LICENSE)
 
-A scratch Spring Boot service for trying out observability and persistence wiring. It exposes a
-small REST API over one JPA entity so there is HTTP traffic and SQL to look at: Actuator,
-OpenTelemetry tracing, Micrometer on Hibernate and on the datasource, datasource-proxy SQL
-logging, Caffeine caching, Zalando Logbook request logging and springdoc for the Swagger UI.
+Spring Boot scratch service for trying out observability and persistence wiring. It serves a small
+REST API over one JPA entity, so there is HTTP traffic and SQL to look at. Around it: Actuator,
+OpenTelemetry tracing, Micrometer metrics for Hibernate and the datasource, datasource-proxy SQL logging,
+Caffeine caching, Logbook request logging and a Swagger UI.
 
 ## Running
 
