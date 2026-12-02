@@ -25,3 +25,7 @@ curl http://localhost:8091/api/person/all
 ## Scope
 
 Use it as a wiring example. It has no tests and is not published to a Maven repository.
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
