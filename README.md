@@ -1,5 +1,7 @@
 # sandbox-service
 
+[![License](https://img.shields.io/github/license/osslabz/sandbox-service)](LICENSE)
+
 A scratch Spring Boot service for trying out observability and persistence wiring. It exposes a
 small REST API over one JPA entity so there is HTTP traffic and SQL to look at: Actuator,
 OpenTelemetry tracing, Micrometer on Hibernate and on the datasource, datasource-proxy SQL
