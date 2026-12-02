@@ -14,7 +14,7 @@
     <version>0.1.0-SNAPSHOT</version>
 
     <name>${project.groupId}:${project.artifactId}</name>
-    <description>Sandbox Service for Spring Boot</description>
+    <description>Spring Boot scratch service for trying out observability and persistence wiring.</description>
     <url>https://github.com/osslabz/sandbox-service</url>
 
     <properties>
