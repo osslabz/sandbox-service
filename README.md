@@ -10,17 +10,16 @@ logging, Caffeine caching, Zalando Logbook request logging and springdoc for the
 Needs Docker and a JDK 25. `spring-boot-docker-compose` starts the Postgres from `compose.yml`,
 and Flyway creates the `person` table with three rows of seed data.
 
-```
+```bash
 ./mvnw spring-boot:run
 ```
 
 The service listens on 8091 and `/` redirects to the Swagger UI.
 
-```
+```bash
 curl http://localhost:8091/api/person/all
 ```
 
-## State
+## Scope
 
-Scratch, and unfinished. Last touched in October 2025, no tests, no releases, and nothing
-published to a Maven repository. Read it as a wiring example, not as a service to depend on.
+Use it as a wiring example. It has no tests and is not published to a Maven repository.
